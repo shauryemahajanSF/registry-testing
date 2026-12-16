@@ -320,6 +320,11 @@ Every app's `domain` field must be one of these. Domains use hyphen-case. Provid
 | `ratings-and-reviews` | Additional Setup | Product ratings and reviews | Bazaarvoice, Yotpo, PowerReviews |
 | `loyalty` | Additional Setup | Loyalty programs and rewards | LoyaltyLion, Smile.io |
 | `search` | Additional Setup | Search and merchandising | Algolia, Elasticsearch |
+| `content-management` | Additional Setup | Content management and delivery | Custom content management integrations |
+| `oms` | Additional Setup | Order management | Custom OMS integrations |
+| `product-catalog` | Additional Setup | Product catalog management | Custom product catalog integrations |
+| `scheduling` | Additional Setup | Scheduling and appointments | Custom scheduling integrations |
+| `consent-management` | Additional Setup | Customer consent and privacy preferences | Custom consent management integrations |
 | `address-verification` | Additional Setup | Address validation and standardization | Smarty, Google Address Validation |
 | `analytics` | Additional Setup | Analytics and reporting | Google Analytics, Segment |
 | `approaching-discounts` | Additional Setup | Approaching discount notifications | Salesforce Approaching Discounts |
