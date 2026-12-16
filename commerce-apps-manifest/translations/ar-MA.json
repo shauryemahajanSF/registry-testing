@@ -46,5 +46,33 @@
   "mock-fraud": {
     "name": "Mock Fraud",
     "description": "Sample fraud Commerce App for ECOM 26.10 checkout orchestration. Email-driven pre-auth and post-auth decisions with no storefront UI."
+  },
+  "custom-content-management": {
+    "name": "نظام إدارة محتوى مخصص",
+    "description": "تكوين تكامل نظام إدارة محتوى مخصص من خلال توفير واجهات API الخاصة بك."
+  },
+  "custom-oms": {
+    "name": "نظام إدارة طلبات مخصص",
+    "description": "تكوين تكامل مخصص لإدارة الطلبات من خلال توفير واجهات API الخاصة بك."
+  },
+  "custom-product-catalog": {
+    "name": "كتالوج منتجات مخصص",
+    "description": "تكوين تكامل كتالوج منتجات مخصص من خلال توفير واجهات API الخاصة بك."
+  },
+  "custom-ratings-and-reviews": {
+    "name": "التقييمات والمراجعات المخصصة",
+    "description": "تكوين تكامل تقييمات ومراجعات مخصص من خلال توفير واجهات API الخاصة بك."
+  },
+  "custom-scheduling": {
+    "name": "جدولة مخصصة",
+    "description": "تكوين تكامل جدولة مخصص من خلال توفير واجهات API الخاصة بك."
+  },
+  "custom-search": {
+    "name": "بحث مخصص",
+    "description": "تكوين تكامل بحث مخصص من خلال توفير واجهات API الخاصة بك."
+  },
+  "custom-consent-management": {
+    "name": "إدارة الموافقة مخصصة",
+    "description": "تكوين تكامل إدارة موافقة مخصص من خلال توفير واجهات API الخاصة بك."
   }
 }
