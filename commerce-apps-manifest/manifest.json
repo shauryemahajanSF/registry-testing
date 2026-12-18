@@ -308,5 +308,71 @@
       "zip": "mock-fraud-v1.0.3.zip",
       "sha256": "14d7b9091cc102c40ab5f0967e39138077dcc3882b13126a3efadeb7c2b312be"
     }
+  ],
+  "content-management": [
+    {
+      "id": "custom-content-management",
+      "name": "Custom Content Management",
+      "description": "Configure a custom content management integration by providing your own APIs.",
+      "iconName": "custom.svg",
+      "domain": "content-management",
+      "type": "custom",
+      "provider": "custom"
+    }
+  ],
+  "oms": [
+    {
+      "id": "custom-oms",
+      "name": "Custom OMS",
+      "description": "Configure a custom order management integration by providing your own APIs.",
+      "iconName": "custom.svg",
+      "domain": "oms",
+      "type": "custom",
+      "provider": "custom"
+    }
+  ],
+  "product-catalog": [
+    {
+      "id": "custom-product-catalog",
+      "name": "Custom Product Catalog",
+      "description": "Configure a custom product catalog integration by providing your own APIs.",
+      "iconName": "custom.svg",
+      "domain": "product-catalog",
+      "type": "custom",
+      "provider": "custom"
+    }
+  ],
+  "ratings-and-reviews": [
+    {
+      "id": "custom-ratings-and-reviews",
+      "name": "Custom Ratings and Reviews",
+      "description": "Configure a custom ratings and reviews integration by providing your own APIs.",
+      "iconName": "custom.svg",
+      "domain": "ratings-and-reviews",
+      "type": "custom",
+      "provider": "custom"
+    }
+  ],
+  "scheduling": [
+    {
+      "id": "custom-scheduling",
+      "name": "Custom Scheduling",
+      "description": "Configure a custom scheduling integration by providing your own APIs.",
+      "iconName": "custom.svg",
+      "domain": "scheduling",
+      "type": "custom",
+      "provider": "custom"
+    }
+  ],
+  "search": [
+    {
+      "id": "custom-search",
+      "name": "Custom Search",
+      "description": "Configure a custom search integration by providing your own APIs.",
+      "iconName": "custom.svg",
+      "domain": "search",
+      "type": "custom",
+      "provider": "custom"
+    }
   ]
 }

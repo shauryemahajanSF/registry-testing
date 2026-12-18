@@ -46,5 +46,29 @@
   "mock-fraud": {
     "name": "Mock-Betrugsschutz",
     "description": "Sample fraud Commerce App for ECOM 26.10 checkout orchestration. Email-driven pre-auth and post-auth decisions with no storefront UI."
+  },
+  "custom-content-management": {
+    "name": "Benutzerdefiniertes Content-Management-System",
+    "description": "Konfigurieren Sie eine benutzerdefinierte Content-Management-System-Integration mit Ihren eigenen APIs."
+  },
+  "custom-oms": {
+    "name": "Benutzerdefiniertes OMS",
+    "description": "Konfigurieren Sie eine benutzerdefinierte Auftragsverwaltungsintegration mit Ihren eigenen APIs."
+  },
+  "custom-product-catalog": {
+    "name": "Benutzerdefinierter Produktkatalog",
+    "description": "Konfigurieren Sie eine benutzerdefinierte Produktkatalogintegration mit Ihren eigenen APIs."
+  },
+  "custom-ratings-and-reviews": {
+    "name": "Benutzerdefinierte Bewertungen und Rezensionen",
+    "description": "Konfigurieren Sie eine benutzerdefinierte Bewertungs- und Rezensionsintegration mit Ihren eigenen APIs."
+  },
+  "custom-scheduling": {
+    "name": "Benutzerdefinierte Terminplanung",
+    "description": "Konfigurieren Sie eine benutzerdefinierte Terminplanungsintegration mit Ihren eigenen APIs."
+  },
+  "custom-search": {
+    "name": "Benutzerdefinierte Suche",
+    "description": "Konfigurieren Sie eine benutzerdefinierte Suchintegration mit Ihren eigenen APIs."
   }
 }

@@ -324,6 +324,10 @@ Every app's `domain` field must be one of these. Domains use hyphen-case. Provid
 | `analytics` | Additional Setup | Analytics and reporting | Google Analytics, Segment |
 | `approaching-discounts` | Additional Setup | Approaching discount notifications | Salesforce Approaching Discounts |
 | `fraud` | Additional Setup | Fraud detection and prevention | Signifyd, Forter, Riskified |
+| `content-management` | Additional Setup | Content management and delivery | Custom content management integrations |
+| `oms` | Additional Setup | Order management | Custom OMS integrations |
+| `product-catalog` | Additional Setup | Product catalog management | Custom product catalog integrations |
+| `scheduling` | Additional Setup | Scheduling and appointments | Custom scheduling integrations |
 
 ## Tech Stack
 
